@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-quantisnow",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n nodes for Quantisnow: SEC filings, insider trades, 8-K events, 13F holdings, financials and Congress trades",
 	"license": "MIT",
 	"homepage": "https://github.com/quantisnow/n8n-nodes-quantisnow#readme",
@@ -31,7 +31,8 @@
 		"test": "npm run build && node --test test/*.test.mjs"
 	},
 	"files": [
-		"dist"
+		"dist",
+		"!dist/tsconfig.tsbuildinfo"
 	],
 	"n8n": {
 		"n8nNodesApiVersion": 1,
